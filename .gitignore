@@ -1,0 +1,4 @@
+graphify-out/
+.claude/settings.local.json
+desktop.ini
+*.rbxl.lock
